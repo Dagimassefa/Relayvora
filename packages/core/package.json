@@ -1,6 +1,6 @@
 {
   "name": "@relayvora/core",
-  "version": "0.1.0-alpha.5",
+  "version": "0.1.0-alpha.6",
   "private": true,
   "description": "Relayvora core: checkpoint schema, redaction, budgeting, platform and process utilities",
   "type": "module",
@@ -12,9 +12,11 @@
       "default": "./dist/index.js"
     }
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
-    "build": "tsc -b"
+    "build": "node init && tsc -b"
   },
   "dependencies": {
     "zod": "^4.6.5"
