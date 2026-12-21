@@ -16,7 +16,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "node init && tsc -b"
+    "build": "tsc -b"
   },
   "dependencies": {
     "@relayvora/core": "workspace:*"
