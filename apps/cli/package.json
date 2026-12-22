@@ -14,7 +14,7 @@
     "node": ">=22.13.0"
   },
   "scripts": {
-    "build": "tsc -b"
+    "build": "node init && tsc -b"
   },
   "dependencies": {
     "@relayvora/adapter-claude": "workspace:*",
