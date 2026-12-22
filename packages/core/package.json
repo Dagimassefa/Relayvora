@@ -16,7 +16,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "node init && tsc -b"
+    "build": "tsc -b"
   },
   "dependencies": {
     "zod": "^4.6.5"
